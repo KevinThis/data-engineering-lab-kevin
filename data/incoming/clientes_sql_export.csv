@@ -1,0 +1,181 @@
+﻿id_cliente,grupo_edad,genero,zona
+1,30-44,No declarado,Tepeji
+2,45+,M,Tepeji
+3,45+,No declarado,Tula
+4,45+,F,Tepeji
+5,30-44,F,Tula
+6,18-29,M,Otra
+7,30-44,M,Tula
+8,30-44,F,Tula
+9,18-29,F,Tepeji
+10,18-29,M,Tula
+11,45+,F,Tepeji
+12,18-29,M,Otra
+13,30-44,F,Otra
+14,45+,No declarado,Tepeji
+15,45+,No declarado,Otra
+16,30-44,M,Tula
+17,18-29,F,Tepeji
+18,30-44,F,Tepeji
+19,18-29,F,Otra
+20,18-29,F,Otra
+21,30-44,No declarado,Tula
+22,18-29,F,Tepeji
+23,30-44,F,Tula
+24,45+,F,Otra
+25,30-44,F,Tula
+26,45+,F,Otra
+27,18-29,No declarado,Tepeji
+28,30-44,M,Tepeji
+29,18-29,M,Tepeji
+30,30-44,F,Tepeji
+31,18-29,No declarado,Tula
+32,30-44,F,Otra
+33,30-44,No declarado,Otra
+34,30-44,F,Tula
+35,18-29,M,Tula
+36,30-44,F,Tepeji
+37,30-44,F,Otra
+38,18-29,F,Tula
+39,45+,F,Otra
+40,30-44,F,Tula
+41,30-44,No declarado,Otra
+42,18-29,F,Tepeji
+43,45+,F,Tepeji
+44,30-44,M,Otra
+45,18-29,F,Tula
+46,30-44,F,Otra
+47,45+,No declarado,Tepeji
+48,30-44,F,Otra
+49,18-29,F,Otra
+50,45+,M,Tepeji
+51,45+,No declarado,Tepeji
+52,45+,M,Tepeji
+53,45+,M,Otra
+54,30-44,No declarado,Tepeji
+55,45+,M,Otra
+56,30-44,F,Tepeji
+57,30-44,M,Otra
+58,30-44,M,Tepeji
+59,18-29,M,Otra
+60,45+,M,Tula
+61,30-44,F,Tepeji
+62,30-44,No declarado,Tula
+63,45+,F,Otra
+64,18-29,F,Otra
+65,30-44,M,Tula
+66,30-44,No declarado,Tepeji
+67,30-44,No declarado,Tepeji
+68,45+,No declarado,Otra
+69,45+,F,Tula
+70,30-44,M,Tepeji
+71,18-29,M,Otra
+72,30-44,F,Tepeji
+73,45+,M,Tula
+74,45+,F,Tepeji
+75,18-29,F,Tula
+76,18-29,M,Tepeji
+77,30-44,M,Tepeji
+78,45+,No declarado,Otra
+79,45+,No declarado,Tepeji
+80,18-29,No declarado,Tepeji
+81,18-29,No declarado,Otra
+82,30-44,M,Tepeji
+83,45+,No declarado,Otra
+84,45+,M,Tepeji
+85,30-44,M,Tepeji
+86,45+,No declarado,Otra
+87,18-29,M,Tula
+88,45+,F,Tula
+89,18-29,No declarado,Otra
+90,18-29,No declarado,Tula
+91,30-44,F,Otra
+92,18-29,F,Tepeji
+93,30-44,F,Tula
+94,45+,No declarado,Tepeji
+95,18-29,M,Tepeji
+96,45+,F,Tula
+97,18-29,No declarado,Tula
+98,30-44,F,Tepeji
+99,45+,No declarado,Tula
+100,45+,F,Tula
+101,18-29,F,Tepeji
+102,30-44,M,Tepeji
+103,30-44,M,Tula
+104,30-44,M,Tepeji
+105,18-29,M,Tepeji
+106,45+,F,Tepeji
+107,18-29,M,Otra
+108,18-29,No declarado,Otra
+109,30-44,F,Otra
+110,30-44,No declarado,Otra
+111,18-29,F,Tula
+112,45+,No declarado,Tepeji
+113,18-29,No declarado,Tepeji
+114,30-44,No declarado,Otra
+115,18-29,M,Otra
+116,18-29,M,Tepeji
+117,45+,F,Otra
+118,18-29,M,Tula
+119,18-29,No declarado,Tepeji
+120,45+,F,Tula
+121,45+,M,Tula
+122,18-29,M,Otra
+123,18-29,No declarado,Otra
+124,30-44,F,Tula
+125,45+,F,Tepeji
+126,45+,No declarado,Tula
+127,18-29,No declarado,Otra
+128,30-44,No declarado,Tula
+129,18-29,M,Otra
+130,30-44,M,Otra
+131,30-44,No declarado,Otra
+132,18-29,No declarado,Otra
+133,18-29,M,Otra
+134,18-29,M,Tepeji
+135,30-44,No declarado,Otra
+136,45+,F,Otra
+137,45+,M,Otra
+138,45+,No declarado,Otra
+139,18-29,F,Tepeji
+140,45+,No declarado,Tula
+141,18-29,F,Otra
+142,45+,M,Tula
+143,30-44,No declarado,Tula
+144,30-44,M,Tula
+145,45+,F,Tula
+146,30-44,F,Tepeji
+147,30-44,F,Otra
+148,45+,F,Tula
+149,18-29,No declarado,Tula
+150,30-44,F,Otra
+151,30-44,M,Otra
+152,30-44,No declarado,Tula
+153,45+,M,Tepeji
+154,18-29,No declarado,Tepeji
+155,45+,M,Tepeji
+156,30-44,F,Tula
+157,45+,F,Tula
+158,18-29,M,Tula
+159,45+,No declarado,Tepeji
+160,30-44,No declarado,Tula
+161,45+,No declarado,Tepeji
+162,45+,F,Tula
+163,45+,M,Tepeji
+164,30-44,No declarado,Otra
+165,18-29,M,Otra
+166,30-44,M,Tula
+167,30-44,No declarado,Tula
+168,30-44,M,Tepeji
+169,30-44,F,Tula
+170,30-44,No declarado,Otra
+171,18-29,F,Tepeji
+172,30-44,M,Otra
+173,45+,No declarado,Otra
+174,45+,No declarado,Tula
+175,18-29,No declarado,Tepeji
+176,45+,No declarado,Tepeji
+177,45+,No declarado,Tula
+178,30-44,M,Tepeji
+179,45+,M,Otra
+180,45+,No declarado,Tula

@@ -1,0 +1,2 @@
+﻿id_producto,nombre,categoria,precio_base,_source_file,_source_record_number,_extracted_at,_rejection_reason
+1,Tour opción 1,Tour,ABC,productos_sql_export.csv,1,2026-11-27T20:10:52Z,precio_base no convertible a número 'ABC'

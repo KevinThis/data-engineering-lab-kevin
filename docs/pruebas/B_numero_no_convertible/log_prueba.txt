@@ -1,0 +1,46 @@
+2026-11-27 14:10:52,559 | INFO | __main__ | PRUEBA B_numero_no_convertible: productos, registro 1: precio_base = ABC
+2026-11-27 14:10:52,559 | INFO | src.main | Inicio del pipeline | _extracted_at de la ejecución: 2026-11-27T20:10:52Z
+2026-11-27 14:10:52,559 | INFO | src.main | ---- Fuente: clientes_sql_export.csv ----
+2026-11-27 14:10:52,559 | INFO | src.extract.csv_extractor | Iniciando extraccion del archivo: clientes_sql_export.csv
+2026-11-27 14:10:52,560 | INFO | src.extract.csv_extractor | Archivo localizado correctamente: clientes_sql_export.csv
+2026-11-27 14:10:52,561 | INFO | src.extract.csv_extractor | Contrato estructural validado correctamente: clientes_sql_export.csv
+2026-11-27 14:10:52,561 | INFO | src.extract.csv_extractor | Registros extraidos: 180
+2026-11-27 14:10:52,561 | INFO | src.main | clientes_sql_export.csv | contrato: CUMPLE | filas extraídas: 180
+2026-11-27 14:10:52,592 | INFO | src.main | clientes_sql_export.csv | extraídas: 180 | válidas: 180 | rechazadas: 0 | conciliación: OK
+2026-11-27 14:10:52,593 | INFO | src.main | clientes_sql_export.csv -> clientes_validos.csv y clientes_rechazados.csv
+2026-11-27 14:10:52,593 | INFO | src.main | ---- Fuente: productos_sql_export.csv ----
+2026-11-27 14:10:52,593 | INFO | src.extract.csv_extractor | Iniciando extraccion del archivo: productos_sql_export.csv
+2026-11-27 14:10:52,593 | INFO | src.extract.csv_extractor | Archivo localizado correctamente: productos_sql_export.csv
+2026-11-27 14:10:52,602 | INFO | src.extract.csv_extractor | Contrato estructural validado correctamente: productos_sql_export.csv
+2026-11-27 14:10:52,602 | INFO | src.extract.csv_extractor | Registros extraidos: 12
+2026-11-27 14:10:52,603 | INFO | src.main | productos_sql_export.csv | contrato: CUMPLE | filas extraídas: 12
+2026-11-27 14:10:52,631 | INFO | src.main | productos_sql_export.csv | extraídas: 12 | válidas: 11 | rechazadas: 1 | conciliación: OK
+2026-11-27 14:10:52,632 | WARNING | src.main | productos_sql_export.csv | regla incumplida: precio_base: numérico -> 1 de 12 registros revisados
+2026-11-27 14:10:52,632 | INFO | src.main | productos_sql_export.csv -> productos_validos.csv y productos_rechazados.csv
+2026-11-27 14:10:52,632 | INFO | src.main | ---- Fuente: campanas.csv ----
+2026-11-27 14:10:52,632 | INFO | src.extract.csv_extractor | Iniciando extraccion del archivo: campanas.csv
+2026-11-27 14:10:52,632 | INFO | src.extract.csv_extractor | Archivo localizado correctamente: campanas.csv
+2026-11-27 14:10:52,633 | INFO | src.extract.csv_extractor | Contrato estructural validado correctamente: campanas.csv
+2026-11-27 14:10:52,633 | INFO | src.extract.csv_extractor | Registros extraidos: 18
+2026-11-27 14:10:52,634 | INFO | src.main | campanas.csv | contrato: CUMPLE | filas extraídas: 18
+2026-11-27 14:10:52,662 | INFO | src.main | campanas.csv | extraídas: 18 | válidas: 18 | rechazadas: 0 | conciliación: OK
+2026-11-27 14:10:52,662 | INFO | src.main | campanas.csv -> campanas_validas.csv y campanas_rechazadas.csv
+2026-11-27 14:10:52,662 | INFO | src.main | ---- Fuente: operaciones_sql_export.csv ----
+2026-11-27 14:10:52,662 | INFO | src.extract.csv_extractor | Iniciando extraccion del archivo: operaciones_sql_export.csv
+2026-11-27 14:10:52,662 | INFO | src.extract.csv_extractor | Archivo localizado correctamente: operaciones_sql_export.csv
+2026-11-27 14:10:52,673 | INFO | src.extract.csv_extractor | Contrato estructural validado correctamente: operaciones_sql_export.csv
+2026-11-27 14:10:52,678 | INFO | src.extract.csv_extractor | Registros extraidos: 1200
+2026-11-27 14:10:52,678 | INFO | src.main | operaciones_sql_export.csv | contrato: CUMPLE | filas extraídas: 1200
+2026-11-27 14:10:52,818 | INFO | src.main | operaciones_sql_export.csv | extraídas: 1200 | válidas: 1095 | rechazadas: 105 | conciliación: OK
+2026-11-27 14:10:52,818 | WARNING | src.main | operaciones_sql_export.csv | regla incumplida: id_producto: existe en productos -> 105 de 1200 registros revisados
+2026-11-27 14:10:52,818 | INFO | src.main | operaciones_sql_export.csv -> operaciones_validas.csv y operaciones_rechazadas.csv
+2026-11-27 14:10:52,818 | INFO | src.main | ---- Fuente: trafico_web.csv ----
+2026-11-27 14:10:52,819 | INFO | src.extract.csv_extractor | Iniciando extraccion del archivo: trafico_web.csv
+2026-11-27 14:10:52,819 | INFO | src.extract.csv_extractor | Archivo localizado correctamente: trafico_web.csv
+2026-11-27 14:10:52,827 | INFO | src.extract.csv_extractor | Contrato estructural validado correctamente: trafico_web.csv
+2026-11-27 14:10:52,829 | INFO | src.extract.csv_extractor | Registros extraidos: 486
+2026-11-27 14:10:52,829 | INFO | src.main | trafico_web.csv | contrato: CUMPLE | filas extraídas: 486
+2026-11-27 14:10:52,912 | INFO | src.main | trafico_web.csv | extraídas: 486 | válidas: 486 | rechazadas: 0 | conciliación: OK
+2026-11-27 14:10:52,913 | INFO | src.main | trafico_web.csv -> trafico_web_valido.csv y trafico_web_rechazado.csv
+2026-11-27 14:10:52,916 | INFO | src.main | Resumen | fuentes procesadas: 5 de 5 | extraídas: 1896 | válidas: 1790 | rechazadas: 106
+2026-11-27 14:10:52,917 | INFO | src.main | Fin del pipeline

@@ -1,0 +1,2 @@
+﻿id_operacion,fecha,id_cliente,id_producto,cantidad,precio_unitario,descuento_pct,ingreso_neto,costo_directo,canal,dispositivo,id_campana,_source_file,_source_record_number,_extracted_at,_rejection_reason
+1,2026-02-30,14,4,1,474.32,0,474.32,275.11,Social,Movil,C14_01_Social,operaciones_sql_export.csv,1,2026-11-27T20:10:52Z,fecha inválida '2026-02-30'

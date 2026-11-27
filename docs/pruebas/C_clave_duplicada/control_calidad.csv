@@ -1,0 +1,118 @@
+﻿archivo,regla,filas_revisadas,incidencias,resultado
+clientes_sql_export.csv,contrato estructural,180,0,CUMPLE
+clientes_sql_export.csv,id_cliente: obligatorio,180,0,CUMPLE
+clientes_sql_export.csv,id_cliente: numérico,180,0,CUMPLE
+clientes_sql_export.csv,id_cliente: entero,180,0,CUMPLE
+clientes_sql_export.csv,grupo_edad: obligatorio,180,0,CUMPLE
+clientes_sql_export.csv,grupo_edad: en catálogo,180,0,CUMPLE
+clientes_sql_export.csv,genero: obligatorio,180,0,CUMPLE
+clientes_sql_export.csv,genero: en catálogo,180,0,CUMPLE
+clientes_sql_export.csv,zona: obligatorio,180,0,CUMPLE
+clientes_sql_export.csv,id_cliente: copias exactas,180,0,CUMPLE
+clientes_sql_export.csv,id_cliente: única (sin conflicto),180,0,CUMPLE
+clientes_sql_export.csv,conciliación: extraídas = válidas + rechazadas,180,0,CUMPLE
+productos_sql_export.csv,contrato estructural,12,0,CUMPLE
+productos_sql_export.csv,id_producto: obligatorio,12,0,CUMPLE
+productos_sql_export.csv,id_producto: numérico,12,0,CUMPLE
+productos_sql_export.csv,id_producto: entero,12,0,CUMPLE
+productos_sql_export.csv,nombre: obligatorio,12,0,CUMPLE
+productos_sql_export.csv,categoria: obligatorio,12,0,CUMPLE
+productos_sql_export.csv,precio_base: obligatorio,12,0,CUMPLE
+productos_sql_export.csv,precio_base: numérico,12,0,CUMPLE
+productos_sql_export.csv,precio_base: no negativo,12,0,CUMPLE
+productos_sql_export.csv,id_producto: copias exactas,12,0,CUMPLE
+productos_sql_export.csv,id_producto: única (sin conflicto),12,0,CUMPLE
+productos_sql_export.csv,conciliación: extraídas = válidas + rechazadas,12,0,CUMPLE
+campanas.csv,contrato estructural,18,0,CUMPLE
+campanas.csv,id_campana: obligatorio,18,0,CUMPLE
+campanas.csv,periodo: obligatorio,18,0,CUMPLE
+campanas.csv,periodo: AAAA-MM válido,18,0,CUMPLE
+campanas.csv,canal: obligatorio,18,0,CUMPLE
+campanas.csv,canal: digital en catálogo,18,0,CUMPLE
+campanas.csv,inversion: obligatorio,18,0,CUMPLE
+campanas.csv,inversion: numérico,18,0,CUMPLE
+campanas.csv,inversion: no negativo,18,0,CUMPLE
+campanas.csv,id_campana: copias exactas,18,0,CUMPLE
+campanas.csv,id_campana: única (sin conflicto),18,0,CUMPLE
+campanas.csv,conciliación: extraídas = válidas + rechazadas,18,0,CUMPLE
+operaciones_sql_export.csv,contrato estructural,1201,0,CUMPLE
+operaciones_sql_export.csv,id_operacion: obligatorio,1201,0,CUMPLE
+operaciones_sql_export.csv,id_operacion: numérico,1201,0,CUMPLE
+operaciones_sql_export.csv,id_operacion: entero,1201,0,CUMPLE
+operaciones_sql_export.csv,id_cliente: obligatorio,1201,0,CUMPLE
+operaciones_sql_export.csv,id_cliente: numérico,1201,0,CUMPLE
+operaciones_sql_export.csv,id_cliente: entero,1201,0,CUMPLE
+operaciones_sql_export.csv,id_producto: obligatorio,1201,0,CUMPLE
+operaciones_sql_export.csv,id_producto: numérico,1201,0,CUMPLE
+operaciones_sql_export.csv,id_producto: entero,1201,0,CUMPLE
+operaciones_sql_export.csv,fecha: obligatorio,1201,0,CUMPLE
+operaciones_sql_export.csv,fecha: AAAA-MM-DD válida,1201,0,CUMPLE
+operaciones_sql_export.csv,cantidad: obligatorio,1201,0,CUMPLE
+operaciones_sql_export.csv,cantidad: numérico,1201,0,CUMPLE
+operaciones_sql_export.csv,cantidad: entero,1201,0,CUMPLE
+operaciones_sql_export.csv,cantidad: mayor que 0,1201,0,CUMPLE
+operaciones_sql_export.csv,precio_unitario: obligatorio,1201,0,CUMPLE
+operaciones_sql_export.csv,precio_unitario: numérico,1201,0,CUMPLE
+operaciones_sql_export.csv,precio_unitario: no negativo,1201,0,CUMPLE
+operaciones_sql_export.csv,descuento_pct: obligatorio,1201,0,CUMPLE
+operaciones_sql_export.csv,descuento_pct: numérico,1201,0,CUMPLE
+operaciones_sql_export.csv,descuento_pct: entre 0 y 1,1201,0,CUMPLE
+operaciones_sql_export.csv,ingreso_neto: obligatorio,1201,0,CUMPLE
+operaciones_sql_export.csv,ingreso_neto: numérico,1201,0,CUMPLE
+operaciones_sql_export.csv,ingreso_neto: no negativo,1201,0,CUMPLE
+operaciones_sql_export.csv,costo_directo: obligatorio,1201,0,CUMPLE
+operaciones_sql_export.csv,costo_directo: numérico,1201,0,CUMPLE
+operaciones_sql_export.csv,costo_directo: no negativo,1201,0,CUMPLE
+operaciones_sql_export.csv,canal: obligatorio,1201,0,CUMPLE
+operaciones_sql_export.csv,canal: en catálogo,1201,0,CUMPLE
+operaciones_sql_export.csv,dispositivo: obligatorio,1201,0,CUMPLE
+operaciones_sql_export.csv,dispositivo: en catálogo,1201,0,CUMPLE
+operaciones_sql_export.csv,id_campana: obligatorio,1201,0,CUMPLE
+operaciones_sql_export.csv,"ingreso_neto: coherente con cantidad, precio y descuento",1201,0,CUMPLE
+operaciones_sql_export.csv,directo: dispositivo = no aplica,231,0,CUMPLE
+operaciones_sql_export.csv,directo: id_campana = SIN_CAMPANA,231,0,CUMPLE
+operaciones_sql_export.csv,"digital: dispositivo escritorio, movil o tableta",970,0,CUMPLE
+operaciones_sql_export.csv,digital: id_campana existe en campañas,970,0,CUMPLE
+operaciones_sql_export.csv,digital: canal coincide con la campaña,970,0,CUMPLE
+operaciones_sql_export.csv,digital: mes de la fecha coincide con el periodo de la campaña,970,0,CUMPLE
+operaciones_sql_export.csv,id_cliente: existe en clientes,1201,0,CUMPLE
+operaciones_sql_export.csv,id_producto: existe en productos,1201,0,CUMPLE
+operaciones_sql_export.csv,id_operacion: copias exactas,1201,1,CON INCIDENCIAS
+operaciones_sql_export.csv,id_operacion: única (sin conflicto),1201,0,CUMPLE
+operaciones_sql_export.csv,conciliación: extraídas = válidas + rechazadas,1201,0,CUMPLE
+trafico_web.csv,contrato estructural,486,0,CUMPLE
+trafico_web.csv,periodo: obligatorio,486,0,CUMPLE
+trafico_web.csv,periodo: AAAA-MM válido,486,0,CUMPLE
+trafico_web.csv,id_campana: obligatorio,486,0,CUMPLE
+trafico_web.csv,canal: obligatorio,486,0,CUMPLE
+trafico_web.csv,canal: digital en catálogo,486,0,CUMPLE
+trafico_web.csv,dispositivo: obligatorio,486,0,CUMPLE
+trafico_web.csv,dispositivo: en catálogo,486,0,CUMPLE
+trafico_web.csv,grupo_edad: obligatorio,486,0,CUMPLE
+trafico_web.csv,grupo_edad: en catálogo,486,0,CUMPLE
+trafico_web.csv,genero: obligatorio,486,0,CUMPLE
+trafico_web.csv,genero: en catálogo,486,0,CUMPLE
+trafico_web.csv,sesiones: obligatorio,486,0,CUMPLE
+trafico_web.csv,sesiones: numérico,486,0,CUMPLE
+trafico_web.csv,sesiones: entero,486,0,CUMPLE
+trafico_web.csv,sesiones: no negativo,486,0,CUMPLE
+trafico_web.csv,sesiones_con_compra: obligatorio,486,0,CUMPLE
+trafico_web.csv,sesiones_con_compra: numérico,486,0,CUMPLE
+trafico_web.csv,sesiones_con_compra: entero,486,0,CUMPLE
+trafico_web.csv,sesiones_con_compra: no negativo,486,0,CUMPLE
+trafico_web.csv,sesiones_rebote: obligatorio,486,0,CUMPLE
+trafico_web.csv,sesiones_rebote: numérico,486,0,CUMPLE
+trafico_web.csv,sesiones_rebote: entero,486,0,CUMPLE
+trafico_web.csv,sesiones_rebote: no negativo,486,0,CUMPLE
+trafico_web.csv,duracion_total_seg: obligatorio,486,0,CUMPLE
+trafico_web.csv,duracion_total_seg: numérico,486,0,CUMPLE
+trafico_web.csv,duracion_total_seg: entero,486,0,CUMPLE
+trafico_web.csv,duracion_total_seg: no negativo,486,0,CUMPLE
+trafico_web.csv,sesiones_con_compra <= sesiones,486,0,CUMPLE
+trafico_web.csv,sesiones_rebote <= sesiones,486,0,CUMPLE
+trafico_web.csv,id_campana: existe en campañas,486,0,CUMPLE
+trafico_web.csv,canal coincide con la campaña,486,0,CUMPLE
+trafico_web.csv,periodo coincide con la campaña,486,0,CUMPLE
+trafico_web.csv,periodo + id_campana + dispositivo + grupo_edad + genero: copias exactas,486,0,CUMPLE
+trafico_web.csv,periodo + id_campana + dispositivo + grupo_edad + genero: única (sin conflicto),486,0,CUMPLE
+trafico_web.csv,conciliación: extraídas = válidas + rechazadas,486,0,CUMPLE

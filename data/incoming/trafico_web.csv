@@ -1,0 +1,487 @@
+﻿periodo,id_campana,canal,dispositivo,grupo_edad,genero,sesiones,sesiones_con_compra,sesiones_rebote,duracion_total_seg
+2026-01,C14_01_Busqueda,Busqueda,Movil,18-29,F,223,5,56,24307
+2026-01,C14_01_Busqueda,Busqueda,Movil,18-29,M,148,3,29,16872
+2026-01,C14_01_Busqueda,Busqueda,Movil,18-29,No declarado,291,6,103,28227
+2026-01,C14_01_Busqueda,Busqueda,Movil,30-44,F,270,5,122,39690
+2026-01,C14_01_Busqueda,Busqueda,Movil,30-44,M,307,6,151,49734
+2026-01,C14_01_Busqueda,Busqueda,Movil,30-44,No declarado,362,7,129,47784
+2026-01,C14_01_Busqueda,Busqueda,Movil,45+,F,231,5,121,43659
+2026-01,C14_01_Busqueda,Busqueda,Movil,45+,M,160,2,78,28000
+2026-01,C14_01_Busqueda,Busqueda,Movil,45+,No declarado,289,6,91,18207
+2026-01,C14_01_Busqueda,Busqueda,Escritorio,18-29,F,78,1,35,7488
+2026-01,C14_01_Busqueda,Busqueda,Escritorio,18-29,M,134,2,72,24790
+2026-01,C14_01_Busqueda,Busqueda,Escritorio,18-29,No declarado,101,1,30,6060
+2026-01,C14_01_Busqueda,Busqueda,Escritorio,30-44,F,71,2,24,12212
+2026-01,C14_01_Busqueda,Busqueda,Escritorio,30-44,M,123,2,41,9225
+2026-01,C14_01_Busqueda,Busqueda,Escritorio,30-44,No declarado,55,1,17,9515
+2026-01,C14_01_Busqueda,Busqueda,Escritorio,45+,F,133,3,26,23275
+2026-01,C14_01_Busqueda,Busqueda,Escritorio,45+,M,75,1,16,11625
+2026-01,C14_01_Busqueda,Busqueda,Escritorio,45+,No declarado,136,5,43,24208
+2026-01,C14_01_Busqueda,Busqueda,Tableta,18-29,F,95,0,21,9310
+2026-01,C14_01_Busqueda,Busqueda,Tableta,18-29,M,81,1,19,10692
+2026-01,C14_01_Busqueda,Busqueda,Tableta,18-29,No declarado,71,0,34,4686
+2026-01,C14_01_Busqueda,Busqueda,Tableta,30-44,F,67,0,19,11256
+2026-01,C14_01_Busqueda,Busqueda,Tableta,30-44,M,67,1,21,9849
+2026-01,C14_01_Busqueda,Busqueda,Tableta,30-44,No declarado,84,1,42,13524
+2026-01,C14_01_Busqueda,Busqueda,Tableta,45+,F,93,2,20,5394
+2026-01,C14_01_Busqueda,Busqueda,Tableta,45+,M,101,1,51,18685
+2026-01,C14_01_Busqueda,Busqueda,Tableta,45+,No declarado,140,3,31,18200
+2026-01,C14_01_Social,Social,Movil,18-29,F,33,0,10,2970
+2026-01,C14_01_Social,Social,Movil,18-29,M,210,3,87,31290
+2026-01,C14_01_Social,Social,Movil,18-29,No declarado,157,2,36,20410
+2026-01,C14_01_Social,Social,Movil,30-44,F,125,2,43,14500
+2026-01,C14_01_Social,Social,Movil,30-44,M,173,3,88,12975
+2026-01,C14_01_Social,Social,Movil,30-44,No declarado,172,2,68,16856
+2026-01,C14_01_Social,Social,Movil,45+,F,272,4,112,41072
+2026-01,C14_01_Social,Social,Movil,45+,M,204,3,110,33048
+2026-01,C14_01_Social,Social,Movil,45+,No declarado,399,7,154,26733
+2026-01,C14_01_Social,Social,Escritorio,18-29,F,111,1,39,15429
+2026-01,C14_01_Social,Social,Escritorio,18-29,M,61,1,11,5307
+2026-01,C14_01_Social,Social,Escritorio,18-29,No declarado,67,0,13,4288
+2026-01,C14_01_Social,Social,Escritorio,30-44,F,114,2,23,7068
+2026-01,C14_01_Social,Social,Escritorio,30-44,M,133,4,27,23541
+2026-01,C14_01_Social,Social,Escritorio,30-44,No declarado,136,3,55,14688
+2026-01,C14_01_Social,Social,Escritorio,45+,F,141,2,74,11139
+2026-01,C14_01_Social,Social,Escritorio,45+,M,87,0,24,10527
+2026-01,C14_01_Social,Social,Escritorio,45+,No declarado,110,3,59,10560
+2026-01,C14_01_Social,Social,Tableta,18-29,F,90,2,41,14490
+2026-01,C14_01_Social,Social,Tableta,18-29,M,41,0,19,6724
+2026-01,C14_01_Social,Social,Tableta,18-29,No declarado,60,0,22,9840
+2026-01,C14_01_Social,Social,Tableta,30-44,F,38,0,15,3496
+2026-01,C14_01_Social,Social,Tableta,30-44,M,101,1,35,14140
+2026-01,C14_01_Social,Social,Tableta,30-44,No declarado,83,1,26,15438
+2026-01,C14_01_Social,Social,Tableta,45+,F,77,0,27,7007
+2026-01,C14_01_Social,Social,Tableta,45+,M,68,0,32,12716
+2026-01,C14_01_Social,Social,Tableta,45+,No declarado,46,0,19,8142
+2026-01,C14_01_Email,Email,Movil,18-29,F,125,2,34,23375
+2026-01,C14_01_Email,Email,Movil,18-29,M,149,2,29,21307
+2026-01,C14_01_Email,Email,Movil,18-29,No declarado,130,1,48,15860
+2026-01,C14_01_Email,Email,Movil,30-44,F,264,6,116,44352
+2026-01,C14_01_Email,Email,Movil,30-44,M,79,0,25,9638
+2026-01,C14_01_Email,Email,Movil,30-44,No declarado,197,3,53,16942
+2026-01,C14_01_Email,Email,Movil,45+,F,151,3,68,20838
+2026-01,C14_01_Email,Email,Movil,45+,M,244,5,63,29036
+2026-01,C14_01_Email,Email,Movil,45+,No declarado,182,4,78,22386
+2026-01,C14_01_Email,Email,Escritorio,18-29,F,130,3,26,15210
+2026-01,C14_01_Email,Email,Escritorio,18-29,M,82,2,34,5494
+2026-01,C14_01_Email,Email,Escritorio,18-29,No declarado,120,2,28,19800
+2026-01,C14_01_Email,Email,Escritorio,30-44,F,110,3,26,8470
+2026-01,C14_01_Email,Email,Escritorio,30-44,M,175,5,93,28000
+2026-01,C14_01_Email,Email,Escritorio,30-44,No declarado,106,2,31,9328
+2026-01,C14_01_Email,Email,Escritorio,45+,F,63,1,15,3843
+2026-01,C14_01_Email,Email,Escritorio,45+,M,117,1,39,16497
+2026-01,C14_01_Email,Email,Escritorio,45+,No declarado,77,1,26,7392
+2026-01,C14_01_Email,Email,Tableta,18-29,F,62,1,32,5518
+2026-01,C14_01_Email,Email,Tableta,18-29,M,74,0,18,8658
+2026-01,C14_01_Email,Email,Tableta,18-29,No declarado,61,0,20,3477
+2026-01,C14_01_Email,Email,Tableta,30-44,F,87,0,45,6786
+2026-01,C14_01_Email,Email,Tableta,30-44,M,69,1,17,13110
+2026-01,C14_01_Email,Email,Tableta,30-44,No declarado,71,0,37,8591
+2026-01,C14_01_Email,Email,Tableta,45+,F,73,0,37,11023
+2026-01,C14_01_Email,Email,Tableta,45+,M,100,1,26,13200
+2026-01,C14_01_Email,Email,Tableta,45+,No declarado,48,0,17,6576
+2026-02,C14_02_Busqueda,Busqueda,Movil,18-29,F,203,3,107,11165
+2026-02,C14_02_Busqueda,Busqueda,Movil,18-29,M,443,10,170,69994
+2026-02,C14_02_Busqueda,Busqueda,Movil,18-29,No declarado,133,2,25,8113
+2026-02,C14_02_Busqueda,Busqueda,Movil,30-44,F,165,3,79,22770
+2026-02,C14_02_Busqueda,Busqueda,Movil,30-44,M,119,1,28,12138
+2026-02,C14_02_Busqueda,Busqueda,Movil,30-44,No declarado,278,5,100,35862
+2026-02,C14_02_Busqueda,Busqueda,Movil,45+,F,230,4,90,35650
+2026-02,C14_02_Busqueda,Busqueda,Movil,45+,M,318,7,172,19398
+2026-02,C14_02_Busqueda,Busqueda,Movil,45+,No declarado,215,4,57,36550
+2026-02,C14_02_Busqueda,Busqueda,Escritorio,18-29,F,156,3,50,12636
+2026-02,C14_02_Busqueda,Busqueda,Escritorio,18-29,M,165,5,72,27555
+2026-02,C14_02_Busqueda,Busqueda,Escritorio,18-29,No declarado,122,4,47,17446
+2026-02,C14_02_Busqueda,Busqueda,Escritorio,30-44,F,64,0,21,11904
+2026-02,C14_02_Busqueda,Busqueda,Escritorio,30-44,M,117,3,61,11232
+2026-02,C14_02_Busqueda,Busqueda,Escritorio,30-44,No declarado,114,3,46,11742
+2026-02,C14_02_Busqueda,Busqueda,Escritorio,45+,F,123,3,32,12546
+2026-02,C14_02_Busqueda,Busqueda,Escritorio,45+,M,119,3,64,17612
+2026-02,C14_02_Busqueda,Busqueda,Escritorio,45+,No declarado,171,4,80,23598
+2026-02,C14_02_Busqueda,Busqueda,Tableta,18-29,F,61,0,12,8418
+2026-02,C14_02_Busqueda,Busqueda,Tableta,18-29,M,78,2,35,10608
+2026-02,C14_02_Busqueda,Busqueda,Tableta,18-29,No declarado,74,1,20,7252
+2026-02,C14_02_Busqueda,Busqueda,Tableta,30-44,F,79,1,35,12008
+2026-02,C14_02_Busqueda,Busqueda,Tableta,30-44,M,37,0,9,6253
+2026-02,C14_02_Busqueda,Busqueda,Tableta,30-44,No declarado,69,0,14,12213
+2026-02,C14_02_Busqueda,Busqueda,Tableta,45+,F,67,1,16,12395
+2026-02,C14_02_Busqueda,Busqueda,Tableta,45+,M,53,0,12,6254
+2026-02,C14_02_Busqueda,Busqueda,Tableta,45+,No declarado,93,0,23,15903
+2026-02,C14_02_Social,Social,Movil,18-29,F,172,3,46,12556
+2026-02,C14_02_Social,Social,Movil,18-29,M,323,5,116,41990
+2026-02,C14_02_Social,Social,Movil,18-29,No declarado,109,1,25,8393
+2026-02,C14_02_Social,Social,Movil,30-44,F,325,6,124,18200
+2026-02,C14_02_Social,Social,Movil,30-44,M,187,2,94,31416
+2026-02,C14_02_Social,Social,Movil,30-44,No declarado,171,3,78,21204
+2026-02,C14_02_Social,Social,Movil,45+,F,178,3,48,26522
+2026-02,C14_02_Social,Social,Movil,45+,M,184,3,36,22816
+2026-02,C14_02_Social,Social,Movil,45+,No declarado,183,2,65,24339
+2026-02,C14_02_Social,Social,Escritorio,18-29,F,92,0,50,15364
+2026-02,C14_02_Social,Social,Escritorio,18-29,M,106,2,47,14840
+2026-02,C14_02_Social,Social,Escritorio,18-29,No declarado,153,4,43,11475
+2026-02,C14_02_Social,Social,Escritorio,30-44,F,45,0,11,2610
+2026-02,C14_02_Social,Social,Escritorio,30-44,M,94,2,32,14570
+2026-02,C14_02_Social,Social,Escritorio,30-44,No declarado,120,2,28,18360
+2026-02,C14_02_Social,Social,Escritorio,45+,F,154,4,80,16940
+2026-02,C14_02_Social,Social,Escritorio,45+,M,64,0,32,4608
+2026-02,C14_02_Social,Social,Escritorio,45+,No declarado,139,3,71,11676
+2026-02,C14_02_Social,Social,Tableta,18-29,F,77,0,22,13860
+2026-02,C14_02_Social,Social,Tableta,18-29,M,44,0,11,3168
+2026-02,C14_02_Social,Social,Tableta,18-29,No declarado,99,3,33,17721
+2026-02,C14_02_Social,Social,Tableta,30-44,F,140,2,27,19600
+2026-02,C14_02_Social,Social,Tableta,30-44,M,81,0,42,4779
+2026-02,C14_02_Social,Social,Tableta,30-44,No declarado,77,0,22,8008
+2026-02,C14_02_Social,Social,Tableta,45+,F,45,0,24,6255
+2026-02,C14_02_Social,Social,Tableta,45+,M,46,0,24,3634
+2026-02,C14_02_Social,Social,Tableta,45+,No declarado,44,0,23,4928
+2026-02,C14_02_Email,Email,Movil,18-29,F,117,1,47,15210
+2026-02,C14_02_Email,Email,Movil,18-29,M,221,5,89,30940
+2026-02,C14_02_Email,Email,Movil,18-29,No declarado,142,2,54,22294
+2026-02,C14_02_Email,Email,Movil,30-44,F,218,4,86,41420
+2026-02,C14_02_Email,Email,Movil,30-44,M,74,1,29,12580
+2026-02,C14_02_Email,Email,Movil,30-44,No declarado,120,2,64,16560
+2026-02,C14_02_Email,Email,Movil,45+,F,301,7,66,35217
+2026-02,C14_02_Email,Email,Movil,45+,M,149,2,43,14900
+2026-02,C14_02_Email,Email,Movil,45+,No declarado,119,1,52,17136
+2026-02,C14_02_Email,Email,Escritorio,18-29,F,92,0,41,16008
+2026-02,C14_02_Email,Email,Escritorio,18-29,M,85,2,38,13770
+2026-02,C14_02_Email,Email,Escritorio,18-29,No declarado,114,4,21,9006
+2026-02,C14_02_Email,Email,Escritorio,30-44,F,151,3,30,20385
+2026-02,C14_02_Email,Email,Escritorio,30-44,M,78,0,20,6006
+2026-02,C14_02_Email,Email,Escritorio,30-44,No declarado,123,4,64,17343
+2026-02,C14_02_Email,Email,Escritorio,45+,F,83,0,30,8300
+2026-02,C14_02_Email,Email,Escritorio,45+,M,87,0,35,10179
+2026-02,C14_02_Email,Email,Escritorio,45+,No declarado,136,2,50,8024
+2026-02,C14_02_Email,Email,Tableta,18-29,F,33,0,8,2937
+2026-02,C14_02_Email,Email,Tableta,18-29,M,125,2,39,13375
+2026-02,C14_02_Email,Email,Tableta,18-29,No declarado,92,1,33,17388
+2026-02,C14_02_Email,Email,Tableta,30-44,F,74,1,20,4736
+2026-02,C14_02_Email,Email,Tableta,30-44,M,35,0,9,6055
+2026-02,C14_02_Email,Email,Tableta,30-44,No declarado,44,0,11,7040
+2026-02,C14_02_Email,Email,Tableta,45+,F,47,0,16,5687
+2026-02,C14_02_Email,Email,Tableta,45+,M,83,0,36,13695
+2026-02,C14_02_Email,Email,Tableta,45+,No declarado,91,1,25,8918
+2026-03,C14_03_Busqueda,Busqueda,Movil,18-29,F,166,2,77,9296
+2026-03,C14_03_Busqueda,Busqueda,Movil,18-29,M,459,10,136,86292
+2026-03,C14_03_Busqueda,Busqueda,Movil,18-29,No declarado,156,2,51,18252
+2026-03,C14_03_Busqueda,Busqueda,Movil,30-44,F,230,4,96,25070
+2026-03,C14_03_Busqueda,Busqueda,Movil,30-44,M,353,7,96,51538
+2026-03,C14_03_Busqueda,Busqueda,Movil,30-44,No declarado,262,5,76,37990
+2026-03,C14_03_Busqueda,Busqueda,Movil,45+,F,196,4,106,24500
+2026-03,C14_03_Busqueda,Busqueda,Movil,45+,M,87,1,46,16095
+2026-03,C14_03_Busqueda,Busqueda,Movil,45+,No declarado,166,3,31,12782
+2026-03,C14_03_Busqueda,Busqueda,Escritorio,18-29,F,40,0,17,7040
+2026-03,C14_03_Busqueda,Busqueda,Escritorio,18-29,M,118,4,61,21476
+2026-03,C14_03_Busqueda,Busqueda,Escritorio,18-29,No declarado,142,3,32,23004
+2026-03,C14_03_Busqueda,Busqueda,Escritorio,30-44,F,58,1,25,4118
+2026-03,C14_03_Busqueda,Busqueda,Escritorio,30-44,M,95,0,29,17575
+2026-03,C14_03_Busqueda,Busqueda,Escritorio,30-44,No declarado,104,2,32,18512
+2026-03,C14_03_Busqueda,Busqueda,Escritorio,45+,F,99,0,48,14058
+2026-03,C14_03_Busqueda,Busqueda,Escritorio,45+,M,82,1,37,11316
+2026-03,C14_03_Busqueda,Busqueda,Escritorio,45+,No declarado,78,2,38,12870
+2026-03,C14_03_Busqueda,Busqueda,Tableta,18-29,F,100,0,50,11200
+2026-03,C14_03_Busqueda,Busqueda,Tableta,18-29,M,90,0,48,6840
+2026-03,C14_03_Busqueda,Busqueda,Tableta,18-29,No declarado,69,0,37,6486
+2026-03,C14_03_Busqueda,Busqueda,Tableta,30-44,F,73,0,21,5548
+2026-03,C14_03_Busqueda,Busqueda,Tableta,30-44,M,74,2,38,11248
+2026-03,C14_03_Busqueda,Busqueda,Tableta,30-44,No declarado,80,1,33,5040
+2026-03,C14_03_Busqueda,Busqueda,Tableta,45+,F,76,0,24,13908
+2026-03,C14_03_Busqueda,Busqueda,Tableta,45+,M,57,0,28,5586
+2026-03,C14_03_Busqueda,Busqueda,Tableta,45+,No declarado,100,0,36,11700
+2026-03,C14_03_Social,Social,Movil,18-29,F,268,5,129,42344
+2026-03,C14_03_Social,Social,Movil,18-29,M,42,0,7,4242
+2026-03,C14_03_Social,Social,Movil,18-29,No declarado,92,1,38,7820
+2026-03,C14_03_Social,Social,Movil,30-44,F,277,4,135,40719
+2026-03,C14_03_Social,Social,Movil,30-44,M,140,1,50,11060
+2026-03,C14_03_Social,Social,Movil,30-44,No declarado,223,3,111,34342
+2026-03,C14_03_Social,Social,Movil,45+,F,240,4,83,33120
+2026-03,C14_03_Social,Social,Movil,45+,M,125,1,66,17750
+2026-03,C14_03_Social,Social,Movil,45+,No declarado,346,6,114,49478
+2026-03,C14_03_Social,Social,Escritorio,18-29,F,51,0,9,8211
+2026-03,C14_03_Social,Social,Escritorio,18-29,M,79,2,42,10270
+2026-03,C14_03_Social,Social,Escritorio,18-29,No declarado,114,2,57,13680
+2026-03,C14_03_Social,Social,Escritorio,30-44,F,70,1,27,13090
+2026-03,C14_03_Social,Social,Escritorio,30-44,M,116,3,56,10092
+2026-03,C14_03_Social,Social,Escritorio,30-44,No declarado,64,1,28,8128
+2026-03,C14_03_Social,Social,Escritorio,45+,F,93,0,23,15345
+2026-03,C14_03_Social,Social,Escritorio,45+,M,74,1,33,6068
+2026-03,C14_03_Social,Social,Escritorio,45+,No declarado,147,3,47,24108
+2026-03,C14_03_Social,Social,Tableta,18-29,F,44,0,11,2816
+2026-03,C14_03_Social,Social,Tableta,18-29,M,46,0,19,4462
+2026-03,C14_03_Social,Social,Tableta,18-29,No declarado,90,0,22,7290
+2026-03,C14_03_Social,Social,Tableta,30-44,F,94,0,38,9682
+2026-03,C14_03_Social,Social,Tableta,30-44,M,146,2,59,9198
+2026-03,C14_03_Social,Social,Tableta,30-44,No declarado,69,0,32,11661
+2026-03,C14_03_Social,Social,Tableta,45+,F,136,2,30,18360
+2026-03,C14_03_Social,Social,Tableta,45+,M,91,1,27,9191
+2026-03,C14_03_Social,Social,Tableta,45+,No declarado,65,1,18,10530
+2026-03,C14_03_Email,Email,Movil,18-29,F,217,4,42,17143
+2026-03,C14_03_Email,Email,Movil,18-29,M,211,4,109,27219
+2026-03,C14_03_Email,Email,Movil,18-29,No declarado,123,2,33,18819
+2026-03,C14_03_Email,Email,Movil,30-44,F,181,3,74,23530
+2026-03,C14_03_Email,Email,Movil,30-44,M,390,9,107,47190
+2026-03,C14_03_Email,Email,Movil,30-44,No declarado,192,4,72,32640
+2026-03,C14_03_Email,Email,Movil,45+,F,140,2,50,17920
+2026-03,C14_03_Email,Email,Movil,45+,M,156,3,34,27924
+2026-03,C14_03_Email,Email,Movil,45+,No declarado,271,5,115,44173
+2026-03,C14_03_Email,Email,Escritorio,18-29,F,82,1,15,10496
+2026-03,C14_03_Email,Email,Escritorio,18-29,M,68,0,37,7548
+2026-03,C14_03_Email,Email,Escritorio,18-29,No declarado,119,1,41,13923
+2026-03,C14_03_Email,Email,Escritorio,30-44,F,147,3,77,10143
+2026-03,C14_03_Email,Email,Escritorio,30-44,M,161,4,86,18354
+2026-03,C14_03_Email,Email,Escritorio,30-44,No declarado,117,4,25,18018
+2026-03,C14_03_Email,Email,Escritorio,45+,F,62,1,13,10788
+2026-03,C14_03_Email,Email,Escritorio,45+,M,117,2,55,16146
+2026-03,C14_03_Email,Email,Escritorio,45+,No declarado,34,0,17,4556
+2026-03,C14_03_Email,Email,Tableta,18-29,F,51,0,27,9435
+2026-03,C14_03_Email,Email,Tableta,18-29,M,132,2,42,19800
+2026-03,C14_03_Email,Email,Tableta,18-29,No declarado,44,0,11,7656
+2026-03,C14_03_Email,Email,Tableta,30-44,F,52,0,17,5876
+2026-03,C14_03_Email,Email,Tableta,30-44,M,61,0,26,11529
+2026-03,C14_03_Email,Email,Tableta,30-44,No declarado,92,1,49,15088
+2026-03,C14_03_Email,Email,Tableta,45+,F,64,0,25,9280
+2026-03,C14_03_Email,Email,Tableta,45+,M,65,0,26,10465
+2026-03,C14_03_Email,Email,Tableta,45+,No declarado,58,1,27,8062
+2026-04,C14_04_Busqueda,Busqueda,Movil,18-29,F,272,3,52,24480
+2026-04,C14_04_Busqueda,Busqueda,Movil,18-29,M,351,5,187,23166
+2026-04,C14_04_Busqueda,Busqueda,Movil,18-29,No declarado,340,4,157,51680
+2026-04,C14_04_Busqueda,Busqueda,Movil,30-44,F,301,4,160,31003
+2026-04,C14_04_Busqueda,Busqueda,Movil,30-44,M,455,6,135,56875
+2026-04,C14_04_Busqueda,Busqueda,Movil,30-44,No declarado,225,2,115,20475
+2026-04,C14_04_Busqueda,Busqueda,Movil,45+,F,291,4,159,25026
+2026-04,C14_04_Busqueda,Busqueda,Movil,45+,M,89,0,29,7298
+2026-04,C14_04_Busqueda,Busqueda,Movil,45+,No declarado,240,3,123,25920
+2026-04,C14_04_Busqueda,Busqueda,Escritorio,18-29,F,83,2,42,12367
+2026-04,C14_04_Busqueda,Busqueda,Escritorio,18-29,M,87,2,20,13224
+2026-04,C14_04_Busqueda,Busqueda,Escritorio,18-29,No declarado,97,0,34,14938
+2026-04,C14_04_Busqueda,Busqueda,Escritorio,30-44,F,131,2,68,14803
+2026-04,C14_04_Busqueda,Busqueda,Escritorio,30-44,M,166,4,70,12782
+2026-04,C14_04_Busqueda,Busqueda,Escritorio,30-44,No declarado,166,6,52,23074
+2026-04,C14_04_Busqueda,Busqueda,Escritorio,45+,F,92,2,17,6624
+2026-04,C14_04_Busqueda,Busqueda,Escritorio,45+,M,151,3,39,27784
+2026-04,C14_04_Busqueda,Busqueda,Escritorio,45+,No declarado,96,1,44,11616
+2026-04,C14_04_Busqueda,Busqueda,Tableta,18-29,F,55,1,21,3905
+2026-04,C14_04_Busqueda,Busqueda,Tableta,18-29,M,75,0,40,8100
+2026-04,C14_04_Busqueda,Busqueda,Tableta,18-29,No declarado,72,0,28,7920
+2026-04,C14_04_Busqueda,Busqueda,Tableta,30-44,F,63,0,28,9072
+2026-04,C14_04_Busqueda,Busqueda,Tableta,30-44,M,98,1,46,13230
+2026-04,C14_04_Busqueda,Busqueda,Tableta,30-44,No declarado,50,0,25,5200
+2026-04,C14_04_Busqueda,Busqueda,Tableta,45+,F,66,1,16,9504
+2026-04,C14_04_Busqueda,Busqueda,Tableta,45+,M,78,0,21,4446
+2026-04,C14_04_Busqueda,Busqueda,Tableta,45+,No declarado,58,0,18,9512
+2026-04,C14_04_Social,Social,Movil,18-29,F,361,4,68,66424
+2026-04,C14_04_Social,Social,Movil,18-29,M,230,2,98,16790
+2026-04,C14_04_Social,Social,Movil,18-29,No declarado,354,4,125,41772
+2026-04,C14_04_Social,Social,Movil,30-44,F,438,5,159,75336
+2026-04,C14_04_Social,Social,Movil,30-44,M,312,3,101,52728
+2026-04,C14_04_Social,Social,Movil,30-44,No declarado,70,0,15,5740
+2026-04,C14_04_Social,Social,Movil,45+,F,518,6,153,53354
+2026-04,C14_04_Social,Social,Movil,45+,M,496,5,110,56544
+2026-04,C14_04_Social,Social,Movil,45+,No declarado,212,2,103,30952
+2026-04,C14_04_Social,Social,Escritorio,18-29,F,103,2,24,12463
+2026-04,C14_04_Social,Social,Escritorio,18-29,M,109,1,53,19184
+2026-04,C14_04_Social,Social,Escritorio,18-29,No declarado,59,1,13,11033
+2026-04,C14_04_Social,Social,Escritorio,30-44,F,45,0,13,4185
+2026-04,C14_04_Social,Social,Escritorio,30-44,M,152,5,35,14744
+2026-04,C14_04_Social,Social,Escritorio,30-44,No declarado,84,1,16,11592
+2026-04,C14_04_Social,Social,Escritorio,45+,F,118,1,57,8142
+2026-04,C14_04_Social,Social,Escritorio,45+,M,176,4,89,22704
+2026-04,C14_04_Social,Social,Escritorio,45+,No declarado,105,1,49,11970
+2026-04,C14_04_Social,Social,Tableta,18-29,F,84,1,45,4620
+2026-04,C14_04_Social,Social,Tableta,18-29,M,73,0,31,10293
+2026-04,C14_04_Social,Social,Tableta,18-29,No declarado,84,0,35,7728
+2026-04,C14_04_Social,Social,Tableta,30-44,F,82,0,44,12546
+2026-04,C14_04_Social,Social,Tableta,30-44,M,55,0,16,5775
+2026-04,C14_04_Social,Social,Tableta,30-44,No declarado,106,1,37,16642
+2026-04,C14_04_Social,Social,Tableta,45+,F,141,2,43,15651
+2026-04,C14_04_Social,Social,Tableta,45+,M,31,0,13,3503
+2026-04,C14_04_Social,Social,Tableta,45+,No declarado,84,0,39,13776
+2026-04,C14_04_Email,Email,Movil,18-29,F,113,1,29,8249
+2026-04,C14_04_Email,Email,Movil,18-29,M,291,4,102,34338
+2026-04,C14_04_Email,Email,Movil,18-29,No declarado,211,2,74,33127
+2026-04,C14_04_Email,Email,Movil,30-44,F,481,6,102,69745
+2026-04,C14_04_Email,Email,Movil,30-44,M,261,3,117,23229
+2026-04,C14_04_Email,Email,Movil,30-44,No declarado,279,3,119,49941
+2026-04,C14_04_Email,Email,Movil,45+,F,497,7,228,78029
+2026-04,C14_04_Email,Email,Movil,45+,M,289,4,91,39593
+2026-04,C14_04_Email,Email,Movil,45+,No declarado,510,7,226,30600
+2026-04,C14_04_Email,Email,Escritorio,18-29,F,33,0,7,4686
+2026-04,C14_04_Email,Email,Escritorio,18-29,M,57,1,14,6954
+2026-04,C14_04_Email,Email,Escritorio,18-29,No declarado,73,1,39,8979
+2026-04,C14_04_Email,Email,Escritorio,30-44,F,76,1,14,13072
+2026-04,C14_04_Email,Email,Escritorio,30-44,M,148,3,73,27824
+2026-04,C14_04_Email,Email,Escritorio,30-44,No declarado,95,0,25,10640
+2026-04,C14_04_Email,Email,Escritorio,45+,F,128,2,56,9216
+2026-04,C14_04_Email,Email,Escritorio,45+,M,68,0,17,11152
+2026-04,C14_04_Email,Email,Escritorio,45+,No declarado,54,1,20,9234
+2026-04,C14_04_Email,Email,Tableta,18-29,F,62,0,22,6634
+2026-04,C14_04_Email,Email,Tableta,18-29,M,69,2,19,11730
+2026-04,C14_04_Email,Email,Tableta,18-29,No declarado,69,0,25,11868
+2026-04,C14_04_Email,Email,Tableta,30-44,F,86,2,35,8256
+2026-04,C14_04_Email,Email,Tableta,30-44,M,32,0,13,5568
+2026-04,C14_04_Email,Email,Tableta,30-44,No declarado,75,2,20,4650
+2026-04,C14_04_Email,Email,Tableta,45+,F,90,0,33,14850
+2026-04,C14_04_Email,Email,Tableta,45+,M,83,1,38,10873
+2026-04,C14_04_Email,Email,Tableta,45+,No declarado,109,1,48,14279
+2026-05,C14_05_Busqueda,Busqueda,Movil,18-29,F,527,7,140,94860
+2026-05,C14_05_Busqueda,Busqueda,Movil,18-29,M,415,6,116,31955
+2026-05,C14_05_Busqueda,Busqueda,Movil,18-29,No declarado,275,3,72,25575
+2026-05,C14_05_Busqueda,Busqueda,Movil,30-44,F,323,4,177,28424
+2026-05,C14_05_Busqueda,Busqueda,Movil,30-44,M,323,4,132,48127
+2026-05,C14_05_Busqueda,Busqueda,Movil,30-44,No declarado,199,2,96,24676
+2026-05,C14_05_Busqueda,Busqueda,Movil,45+,F,453,6,241,70215
+2026-05,C14_05_Busqueda,Busqueda,Movil,45+,M,323,4,150,42959
+2026-05,C14_05_Busqueda,Busqueda,Movil,45+,No declarado,569,8,288,55762
+2026-05,C14_05_Busqueda,Busqueda,Escritorio,18-29,F,71,1,35,5467
+2026-05,C14_05_Busqueda,Busqueda,Escritorio,18-29,M,147,3,48,15435
+2026-05,C14_05_Busqueda,Busqueda,Escritorio,18-29,No declarado,67,1,27,8710
+2026-05,C14_05_Busqueda,Busqueda,Escritorio,30-44,F,105,3,46,19530
+2026-05,C14_05_Busqueda,Busqueda,Escritorio,30-44,M,113,1,32,10170
+2026-05,C14_05_Busqueda,Busqueda,Escritorio,30-44,No declarado,116,1,38,16820
+2026-05,C14_05_Busqueda,Busqueda,Escritorio,45+,F,85,2,25,8330
+2026-05,C14_05_Busqueda,Busqueda,Escritorio,45+,M,108,2,26,15984
+2026-05,C14_05_Busqueda,Busqueda,Escritorio,45+,No declarado,60,0,19,10320
+2026-05,C14_05_Busqueda,Busqueda,Tableta,18-29,F,66,0,18,7062
+2026-05,C14_05_Busqueda,Busqueda,Tableta,18-29,M,49,0,25,6664
+2026-05,C14_05_Busqueda,Busqueda,Tableta,18-29,No declarado,89,0,43,15130
+2026-05,C14_05_Busqueda,Busqueda,Tableta,30-44,F,103,1,42,7107
+2026-05,C14_05_Busqueda,Busqueda,Tableta,30-44,M,81,1,24,13446
+2026-05,C14_05_Busqueda,Busqueda,Tableta,30-44,No declarado,71,0,20,11005
+2026-05,C14_05_Busqueda,Busqueda,Tableta,45+,F,61,1,13,10126
+2026-05,C14_05_Busqueda,Busqueda,Tableta,45+,M,106,1,29,19716
+2026-05,C14_05_Busqueda,Busqueda,Tableta,45+,No declarado,77,2,22,9394
+2026-05,C14_05_Social,Social,Movil,18-29,F,326,3,97,38794
+2026-05,C14_05_Social,Social,Movil,18-29,M,224,2,42,31360
+2026-05,C14_05_Social,Social,Movil,18-29,No declarado,211,2,67,27852
+2026-05,C14_05_Social,Social,Movil,30-44,F,351,4,86,48087
+2026-05,C14_05_Social,Social,Movil,30-44,M,403,4,87,55211
+2026-05,C14_05_Social,Social,Movil,30-44,No declarado,362,4,136,20996
+2026-05,C14_05_Social,Social,Movil,45+,F,199,2,39,21094
+2026-05,C14_05_Social,Social,Movil,45+,M,143,1,26,26884
+2026-05,C14_05_Social,Social,Movil,45+,No declarado,290,3,152,44370
+2026-05,C14_05_Social,Social,Escritorio,18-29,F,44,0,10,6336
+2026-05,C14_05_Social,Social,Escritorio,18-29,M,167,3,62,20207
+2026-05,C14_05_Social,Social,Escritorio,18-29,No declarado,98,2,33,16758
+2026-05,C14_05_Social,Social,Escritorio,30-44,F,83,2,30,13280
+2026-05,C14_05_Social,Social,Escritorio,30-44,M,181,4,80,21177
+2026-05,C14_05_Social,Social,Escritorio,30-44,No declarado,53,0,26,6095
+2026-05,C14_05_Social,Social,Escritorio,45+,F,127,2,62,10033
+2026-05,C14_05_Social,Social,Escritorio,45+,M,191,4,58,12415
+2026-05,C14_05_Social,Social,Escritorio,45+,No declarado,123,2,52,8487
+2026-05,C14_05_Social,Social,Tableta,18-29,F,121,1,40,8591
+2026-05,C14_05_Social,Social,Tableta,18-29,M,71,1,30,7313
+2026-05,C14_05_Social,Social,Tableta,18-29,No declarado,54,0,16,5184
+2026-05,C14_05_Social,Social,Tableta,30-44,F,72,0,35,4248
+2026-05,C14_05_Social,Social,Tableta,30-44,M,42,0,10,3318
+2026-05,C14_05_Social,Social,Tableta,30-44,No declarado,55,0,19,6545
+2026-05,C14_05_Social,Social,Tableta,45+,F,40,0,21,4840
+2026-05,C14_05_Social,Social,Tableta,45+,M,104,2,41,9360
+2026-05,C14_05_Social,Social,Tableta,45+,No declarado,90,0,21,5670
+2026-05,C14_05_Email,Email,Movil,18-29,F,501,7,143,41082
+2026-05,C14_05_Email,Email,Movil,18-29,M,123,1,31,19434
+2026-05,C14_05_Email,Email,Movil,18-29,No declarado,158,2,35,14694
+2026-05,C14_05_Email,Email,Movil,30-44,F,454,6,182,45400
+2026-05,C14_05_Email,Email,Movil,30-44,M,326,4,130,44988
+2026-05,C14_05_Email,Email,Movil,30-44,No declarado,298,4,134,27714
+2026-05,C14_05_Email,Email,Movil,45+,F,272,3,111,33728
+2026-05,C14_05_Email,Email,Movil,45+,M,160,1,28,18880
+2026-05,C14_05_Email,Email,Movil,45+,No declarado,282,3,138,48786
+2026-05,C14_05_Email,Email,Escritorio,18-29,F,97,1,51,12028
+2026-05,C14_05_Email,Email,Escritorio,18-29,M,86,1,39,7568
+2026-05,C14_05_Email,Email,Escritorio,18-29,No declarado,131,2,29,21353
+2026-05,C14_05_Email,Email,Escritorio,30-44,F,158,4,33,18328
+2026-05,C14_05_Email,Email,Escritorio,30-44,M,89,1,18,8722
+2026-05,C14_05_Email,Email,Escritorio,30-44,No declarado,110,2,36,18040
+2026-05,C14_05_Email,Email,Escritorio,45+,F,82,0,32,11890
+2026-05,C14_05_Email,Email,Escritorio,45+,M,61,0,15,10309
+2026-05,C14_05_Email,Email,Escritorio,45+,No declarado,136,3,42,8976
+2026-05,C14_05_Email,Email,Tableta,18-29,F,89,1,19,5785
+2026-05,C14_05_Email,Email,Tableta,18-29,M,70,0,31,7840
+2026-05,C14_05_Email,Email,Tableta,18-29,No declarado,48,0,10,5904
+2026-05,C14_05_Email,Email,Tableta,30-44,F,56,0,30,8008
+2026-05,C14_05_Email,Email,Tableta,30-44,M,84,1,18,11256
+2026-05,C14_05_Email,Email,Tableta,30-44,No declarado,51,0,20,4998
+2026-05,C14_05_Email,Email,Tableta,45+,F,73,1,18,11899
+2026-05,C14_05_Email,Email,Tableta,45+,M,100,0,33,17300
+2026-05,C14_05_Email,Email,Tableta,45+,No declarado,54,0,26,4158
+2026-06,C14_06_Busqueda,Busqueda,Movil,18-29,F,174,2,74,29580
+2026-06,C14_06_Busqueda,Busqueda,Movil,18-29,M,269,3,122,16678
+2026-06,C14_06_Busqueda,Busqueda,Movil,18-29,No declarado,219,2,90,37011
+2026-06,C14_06_Busqueda,Busqueda,Movil,30-44,F,420,5,220,73080
+2026-06,C14_06_Busqueda,Busqueda,Movil,30-44,M,546,8,136,102102
+2026-06,C14_06_Busqueda,Busqueda,Movil,30-44,No declarado,213,2,115,38979
+2026-06,C14_06_Busqueda,Busqueda,Movil,45+,F,41,0,14,3198
+2026-06,C14_06_Busqueda,Busqueda,Movil,45+,M,286,3,120,25740
+2026-06,C14_06_Busqueda,Busqueda,Movil,45+,No declarado,416,6,166,64480
+2026-06,C14_06_Busqueda,Busqueda,Escritorio,18-29,F,79,1,29,7268
+2026-06,C14_06_Busqueda,Busqueda,Escritorio,18-29,M,104,2,18,18720
+2026-06,C14_06_Busqueda,Busqueda,Escritorio,18-29,No declarado,169,4,50,22815
+2026-06,C14_06_Busqueda,Busqueda,Escritorio,30-44,F,113,3,40,10848
+2026-06,C14_06_Busqueda,Busqueda,Escritorio,30-44,M,59,1,29,7493
+2026-06,C14_06_Busqueda,Busqueda,Escritorio,30-44,No declarado,63,0,32,11340
+2026-06,C14_06_Busqueda,Busqueda,Escritorio,45+,F,83,1,26,12782
+2026-06,C14_06_Busqueda,Busqueda,Escritorio,45+,M,92,1,44,15916
+2026-06,C14_06_Busqueda,Busqueda,Escritorio,45+,No declarado,132,2,66,9900
+2026-06,C14_06_Busqueda,Busqueda,Tableta,18-29,F,35,0,15,2310
+2026-06,C14_06_Busqueda,Busqueda,Tableta,18-29,M,75,0,22,14250
+2026-06,C14_06_Busqueda,Busqueda,Tableta,18-29,No declarado,74,0,29,10360
+2026-06,C14_06_Busqueda,Busqueda,Tableta,30-44,F,58,0,29,9106
+2026-06,C14_06_Busqueda,Busqueda,Tableta,30-44,M,78,0,36,4758
+2026-06,C14_06_Busqueda,Busqueda,Tableta,30-44,No declarado,79,1,23,12561
+2026-06,C14_06_Busqueda,Busqueda,Tableta,45+,F,65,0,27,5395
+2026-06,C14_06_Busqueda,Busqueda,Tableta,45+,M,55,0,12,9185
+2026-06,C14_06_Busqueda,Busqueda,Tableta,45+,No declarado,86,2,39,11954
+2026-06,C14_06_Social,Social,Movil,18-29,F,288,3,86,25920
+2026-06,C14_06_Social,Social,Movil,18-29,M,708,8,370,106908
+2026-06,C14_06_Social,Social,Movil,18-29,No declarado,271,3,60,24932
+2026-06,C14_06_Social,Social,Movil,30-44,F,393,4,151,36549
+2026-06,C14_06_Social,Social,Movil,30-44,M,365,4,99,60225
+2026-06,C14_06_Social,Social,Movil,30-44,No declarado,381,4,204,60579
+2026-06,C14_06_Social,Social,Movil,45+,F,41,0,22,4264
+2026-06,C14_06_Social,Social,Movil,45+,M,213,2,101,34293
+2026-06,C14_06_Social,Social,Movil,45+,No declarado,515,6,200,90125
+2026-06,C14_06_Social,Social,Escritorio,18-29,F,136,2,62,19720
+2026-06,C14_06_Social,Social,Escritorio,18-29,M,158,3,31,27334
+2026-06,C14_06_Social,Social,Escritorio,18-29,No declarado,70,1,13,11970
+2026-06,C14_06_Social,Social,Escritorio,30-44,F,127,2,36,13589
+2026-06,C14_06_Social,Social,Escritorio,30-44,M,109,1,58,8393
+2026-06,C14_06_Social,Social,Escritorio,30-44,No declarado,52,0,25,5980
+2026-06,C14_06_Social,Social,Escritorio,45+,F,63,1,28,10710
+2026-06,C14_06_Social,Social,Escritorio,45+,M,84,0,19,6636
+2026-06,C14_06_Social,Social,Escritorio,45+,No declarado,119,1,45,16779
+2026-06,C14_06_Social,Social,Tableta,18-29,F,55,0,11,8965
+2026-06,C14_06_Social,Social,Tableta,18-29,M,65,0,30,5785
+2026-06,C14_06_Social,Social,Tableta,18-29,No declarado,77,1,27,7854
+2026-06,C14_06_Social,Social,Tableta,30-44,F,45,0,18,3015
+2026-06,C14_06_Social,Social,Tableta,30-44,M,39,0,12,7215
+2026-06,C14_06_Social,Social,Tableta,30-44,No declarado,120,1,56,20520
+2026-06,C14_06_Social,Social,Tableta,45+,F,84,0,24,15456
+2026-06,C14_06_Social,Social,Tableta,45+,M,48,0,8,7728
+2026-06,C14_06_Social,Social,Tableta,45+,No declarado,111,1,44,19536
+2026-06,C14_06_Email,Email,Movil,18-29,F,108,1,33,6912
+2026-06,C14_06_Email,Email,Movil,18-29,M,250,3,133,21250
+2026-06,C14_06_Email,Email,Movil,18-29,No declarado,209,2,67,29051
+2026-06,C14_06_Email,Email,Movil,30-44,F,301,4,104,34314
+2026-06,C14_06_Email,Email,Movil,30-44,M,554,8,200,94734
+2026-06,C14_06_Email,Email,Movil,30-44,No declarado,286,3,106,39182
+2026-06,C14_06_Email,Email,Movil,45+,F,607,8,213,72233
+2026-06,C14_06_Email,Email,Movil,45+,M,175,2,73,26425
+2026-06,C14_06_Email,Email,Movil,45+,No declarado,462,6,222,39732
+2026-06,C14_06_Email,Email,Escritorio,18-29,F,92,1,17,6624
+2026-06,C14_06_Email,Email,Escritorio,18-29,M,45,0,8,8190
+2026-06,C14_06_Email,Email,Escritorio,18-29,No declarado,105,2,52,10710
+2026-06,C14_06_Email,Email,Escritorio,30-44,F,145,6,77,21025
+2026-06,C14_06_Email,Email,Escritorio,30-44,M,67,1,34,7504
+2026-06,C14_06_Email,Email,Escritorio,30-44,No declarado,118,3,48,9676
+2026-06,C14_06_Email,Email,Escritorio,45+,F,93,3,18,12369
+2026-06,C14_06_Email,Email,Escritorio,45+,M,36,0,19,3924
+2026-06,C14_06_Email,Email,Escritorio,45+,No declarado,119,3,42,20349
+2026-06,C14_06_Email,Email,Tableta,18-29,F,79,0,40,7426
+2026-06,C14_06_Email,Email,Tableta,18-29,M,91,1,17,5733
+2026-06,C14_06_Email,Email,Tableta,18-29,No declarado,76,0,22,6232
+2026-06,C14_06_Email,Email,Tableta,30-44,F,75,2,14,6600
+2026-06,C14_06_Email,Email,Tableta,30-44,M,55,1,13,5720
+2026-06,C14_06_Email,Email,Tableta,30-44,No declarado,46,0,16,4830
+2026-06,C14_06_Email,Email,Tableta,45+,F,120,2,38,12840
+2026-06,C14_06_Email,Email,Tableta,45+,M,100,0,52,11800
+2026-06,C14_06_Email,Email,Tableta,45+,No declarado,109,1,42,17658

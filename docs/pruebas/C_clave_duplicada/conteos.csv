@@ -1,0 +1,6 @@
+﻿archivo,estado,filas_extraidas,filas_validas,filas_rechazadas,conciliado,salida_validos,salida_rechazados,extracted_at
+clientes_sql_export.csv,PROCESADA,180,180,0,SI,data/processed/clientes_validos.csv,data/rejected/clientes_rechazados.csv,2026-11-27T20:10:52Z
+productos_sql_export.csv,PROCESADA,12,12,0,SI,data/processed/productos_validos.csv,data/rejected/productos_rechazados.csv,2026-11-27T20:10:52Z
+campanas.csv,PROCESADA,18,18,0,SI,data/processed/campanas_validas.csv,data/rejected/campanas_rechazadas.csv,2026-11-27T20:10:52Z
+operaciones_sql_export.csv,PROCESADA,1201,1200,1,SI,data/processed/operaciones_validas.csv,data/rejected/operaciones_rechazadas.csv,2026-11-27T20:10:52Z
+trafico_web.csv,PROCESADA,486,486,0,SI,data/processed/trafico_web_valido.csv,data/rejected/trafico_web_rechazado.csv,2026-11-27T20:10:52Z

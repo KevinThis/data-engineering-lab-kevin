@@ -1,0 +1,6 @@
+﻿id_operacion,fecha,id_cliente,id_producto,cantidad,precio_unitario,descuento_pct,ingreso_neto,costo_directo,canal,dispositivo,id_campana,_source_file,_source_record_number,_extracted_at,_rejection_reason
+657,2026-04-27,1,6,1,585.2,0,585.2,339.42,Directo,No aplica,SIN_CAMPANA,operaciones_sql_export.csv,657,2026-11-27T20:10:53Z,id_cliente sin referencia en el catálogo válido de clientes '1'
+699,2026-04-04,1,4,2,474.32,0,948.64,550.21,Busqueda,Escritorio,C14_04_Busqueda,operaciones_sql_export.csv,699,2026-11-27T20:10:53Z,id_cliente sin referencia en el catálogo válido de clientes '1'
+1056,2026-06-29,1,4,1,474.32,0.15,403.17,275.11,Busqueda,Tableta,C14_06_Busqueda,operaciones_sql_export.csv,1056,2026-11-27T20:10:53Z,id_cliente sin referencia en el catálogo válido de clientes '1'
+1101,2026-06-28,1,10,1,806.96,0.15,685.92,468.04,Busqueda,Movil,C14_06_Busqueda,operaciones_sql_export.csv,1101,2026-11-27T20:10:53Z,id_cliente sin referencia en el catálogo válido de clientes '1'
+1188,2026-06-16,1,7,1,640.64,0.05,608.61,371.57,Email,Movil,C14_06_Email,operaciones_sql_export.csv,1188,2026-11-27T20:10:53Z,id_cliente sin referencia en el catálogo válido de clientes '1'

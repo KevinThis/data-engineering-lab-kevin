@@ -1,0 +1,13 @@
+﻿id_producto,nombre,categoria,precio_base
+1,Tour opción 1,Tour,308.0
+2,Tour opción 2,Tour,363.44
+3,Tour opción 3,Tour,418.88
+4,Tour opción 4,Tour,474.32
+5,Hospedaje opción 1,Hospedaje,529.76
+6,Hospedaje opción 2,Hospedaje,585.2
+7,Hospedaje opción 3,Hospedaje,640.64
+8,Hospedaje opción 4,Hospedaje,696.08
+9,Paquete opción 1,Paquete,751.52
+10,Paquete opción 2,Paquete,806.96
+11,Paquete opción 3,Paquete,862.4
+12,Paquete opción 4,Paquete,917.84
