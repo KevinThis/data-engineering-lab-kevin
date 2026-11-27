@@ -9,7 +9,7 @@ Repositorio: https://github.com/KevinThis/data-engineering-lab-kevin
 1. `main`: commit inicial con `.gitignore`.
 2. `feature/preparacion-csv`: rama con el trabajo de la actividad.
    `logs/`, `data/processed/`, `data/rejected/` y `data/temp/` quedan excluidos por `.gitignore`.
-3. Pull request `feature/preparacion-csv` → `main` para revisión y merge, como en el flujo del curso.
+3. La integración a `main` se realiza con el flujo de revisión y merge del curso.
 
 ## Comandos
 
@@ -65,6 +65,3 @@ nothing to commit, working tree clean
 
 Archivos versionados: 70. Ninguno pertenece a `logs/`, `data/processed/`, `data/rejected/`, `data/temp/` ni `.venv/`
 (excluidos por `.gitignore`); esas salidas y `logs/pipeline.log` se entregan en el ZIP.
-
-Pull request: `feature/preparacion-csv` → `main`
-(https://github.com/KevinThis/data-engineering-lab-kevin/pull/new/feature/preparacion-csv).
